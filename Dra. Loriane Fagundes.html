@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Loriane Fagundes | Estética Avançada — Belo Horizonte</title>
+<meta name="description" content="Procedimentos estéticos personalizados para valorizar sua beleza natural, com segurança e naturalidade. Agende sua avaliação em Belo Horizonte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --white:#FFFFFF;
+    --off:#F7F4EF;
+    --black:#16130F;
+    --brown:#6B4226;
+    --brown-dark:#452B18;
+    --brown-light:#9C7752;
+    --gray:#6E655C;
+    --border:#E6DFD3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--black);
+    background:var(--white);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  button{font-family:inherit;}
+  h1,h2,h3,h4{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    line-height:1.12;
+    color:var(--black);
+    letter-spacing:-0.01em;
+  }
+  .container{max-width:1260px;margin:0 auto;padding:0 40px;}
+  .eyebrow{
+    font-size:13px;
+    letter-spacing:0.04em;
+    color:var(--brown);
+    font-style:italic;
+    font-family:'Fraunces',serif;
+  }
+
+  /* ---- reveal-on-scroll ---- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.3,1), transform .8s cubic-bezier(.2,.7,.3,1);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+  .reveal-stagger > *{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.3,1), transform .7s cubic-bezier(.2,.7,.3,1);}
+  .reveal-stagger.in > *{opacity:1;transform:translateY(0);}
+  .reveal-stagger.in > *:nth-child(1){transition-delay:.05s;}
+  .reveal-stagger.in > *:nth-child(2){transition-delay:.14s;}
+  .reveal-stagger.in > *:nth-child(3){transition-delay:.23s;}
+  .reveal-stagger.in > *:nth-child(4){transition-delay:.32s;}
+  .reveal-stagger.in > *:nth-child(5){transition-delay:.41s;}
+  .reveal-stagger.in > *:nth-child(6){transition-delay:.5s;}
+  .reveal-stagger.in > *:nth-child(7){transition-delay:.59s;}
+  @media (prefers-reduced-motion: reduce){
+    .reveal, .reveal-stagger > *{opacity:1 !important;transform:none !important;transition:none !important;}
+    html{scroll-behavior:auto;}
+  }
+
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:15px 28px;font-size:14px;font-weight:500;
+    border-radius:100px;
+    transition:background .35s ease, color .35s ease, border-color .35s ease, transform .35s ease;
+    white-space:nowrap;
+  }
+  .btn:active{transform:scale(.97);}
+  .btn-primary{background:var(--black);color:var(--white);border:1px solid var(--black);}
+  .btn-primary:hover{background:var(--brown);border-color:var(--brown);}
+  .btn-outline{background:transparent;color:var(--black);border:1px solid var(--border);}
+  .btn-outline:hover{border-color:var(--black);}
+  .btn-white{background:var(--white);color:var(--black);border:1px solid var(--white);}
+  .btn-white:hover{background:var(--brown);color:var(--white);border-color:var(--brown);}
+  .btn-cream{background:var(--off);color:var(--black);border:1px solid var(--off);}
+  .btn-cream:hover{background:var(--brown);color:var(--white);}
+  .btn-arrow{
+    width:48px;height:48px;border-radius:50%;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--black);color:var(--white);
+    transition:background .35s ease, transform .35s ease;
+  }
+  .btn-arrow:hover{background:var(--brown);transform:rotate(45deg);}
+  .btn-arrow svg{width:18px;height:18px;}
+  .cta-group{display:flex;align-items:center;gap:12px;}
+
+  /* ===== HEADER ===== */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    padding:26px 0;
+    transition:background .4s ease, padding .4s ease, box-shadow .4s ease;
+  }
+  header.on-image nav a, header.on-image .logo{color:var(--white);}
+  header.scrolled{background:rgba(255,255,255,0.94);backdrop-filter:blur(10px);padding:14px 0;box-shadow:0 1px 0 var(--border);}
+  header.scrolled nav a, header.scrolled .logo{color:var(--black) !important;}
+  header .container{display:flex;align-items:center;justify-content:space-between;}
+  .logo{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:21px;color:var(--black);transition:color .3s ease;}
+  .logo span{color:var(--brown-light);}
+  header.on-image .logo span{color:var(--white);opacity:.75;}
+  nav.main-nav{display:flex;align-items:center;gap:34px;}
+  nav.main-nav a{font-size:14px;position:relative;padding-bottom:4px;transition:color .3s ease;color:var(--black);}
+  nav.main-nav a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1px;background:currentColor;transition:width .3s ease;}
+  nav.main-nav a:hover::after{width:100%;}
+  .header-actions{display:flex;align-items:center;gap:14px;}
+  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;}
+  .burger span{width:24px;height:1px;background:currentColor;display:block;}
+  header.on-image .burger{color:var(--white);}
+
+  .mobile-menu{
+    position:fixed;inset:0;background:var(--white);z-index:1100;
+    display:flex;flex-direction:column;padding:30px 30px;
+    transform:translateY(-100%);transition:transform .5s cubic-bezier(.2,.7,.3,1);
+  }
+  .mobile-menu.open{transform:translateY(0);}
+  .mobile-menu-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:60px;}
+  .mobile-menu nav{display:flex;flex-direction:column;gap:26px;margin-bottom:auto;}
+  .mobile-menu nav a{font-family:'Fraunces',serif;font-size:28px;font-weight:400;}
+  .mobile-close{background:none;border:none;font-size:28px;font-family:'Fraunces',serif;cursor:pointer;color:var(--black);}
+
+  /* ===== HERO CAROUSEL ===== */
+  .hero{position:relative;height:100vh;min-height:640px;overflow:hidden;background:var(--black);}
+  .hero-slide{
+    position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;
+  }
+  .hero-slide.active{opacity:1;}
+  .hero-slide img{width:100%;height:100%;object-fit:cover;}
+  .hero-slide::after{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(22,19,15,0.55) 0%, rgba(22,19,15,0.15) 32%, rgba(22,19,15,0.1) 55%, rgba(22,19,15,0.75) 100%);
+  }
+  .hero-content{
+    position:relative;z-index:2;height:100%;display:flex;flex-direction:column;
+    justify-content:space-between;padding:150px 0 50px 0;
+  }
+  .hero-top{display:flex;justify-content:space-between;gap:60px;align-items:flex-start;}
+  .hero-headline{
+    font-family:'Inter',sans-serif;font-weight:800;text-transform:uppercase;
+    font-size:clamp(34px,5.2vw,62px);line-height:1.06;letter-spacing:-0.01em;
+    color:var(--white);max-width:640px;
+  }
+  .hero-sub{max-width:280px;color:rgba(255,255,255,0.88);font-size:14.5px;line-height:1.6;padding-top:14px;}
+  .hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;}
+  .service-pills{display:flex;flex-wrap:wrap;gap:10px;max-width:520px;}
+  .service-pill{
+    padding:10px 20px;border-radius:100px;font-size:13.5px;
+    border:1px solid rgba(255,255,255,0.4);color:var(--white);
+    background:rgba(255,255,255,0.06);backdrop-filter:blur(6px);
+    transition:background .3s ease,border-color .3s ease;
+  }
+  .service-pill.is-active{background:var(--white);color:var(--black);border-color:var(--white);}
+
+  .hero-card{
+    background:var(--white);border-radius:16px;padding:16px 20px;
+    display:flex;align-items:center;gap:14px;width:280px;flex-shrink:0;
+    box-shadow:0 18px 40px rgba(0,0,0,0.18);
+  }
+  .hero-card-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;flex-shrink:0;border:1px solid var(--border);}
+  .hero-card-avatar img{width:100%;height:100%;object-fit:cover;}
+  .hero-card-text{flex:1;}
+  .hero-card-text .name{font-family:'Fraunces',serif;font-size:15px;font-weight:500;}
+  .hero-card-text .role{font-size:12px;color:var(--gray);margin-top:2px;}
+  .hero-card-rating{font-size:11.5px;color:var(--brown);margin-top:5px;}
+
+  .hero-nav{
+    position:absolute;top:150px;right:40px;z-index:3;
+    display:flex;align-items:center;gap:14px;color:var(--white);
+    font-size:13px;
+  }
+  .hero-nav-arrow{
+    width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,0.5);
+    display:flex;align-items:center;justify-content:center;cursor:pointer;
+    transition:background .3s ease;
+    background:transparent;color:var(--white);
+  }
+  .hero-nav-arrow:hover{background:rgba(255,255,255,0.15);}
+  .hero-progress{width:90px;height:2px;background:rgba(255,255,255,0.3);position:relative;border-radius:2px;overflow:hidden;}
+  .hero-progress-bar{position:absolute;left:0;top:0;bottom:0;background:var(--white);width:20%;transition:width .3s ease;}
+  @media (max-width:860px){ .hero-nav{display:none;} }
+
+  /* ===== SIGNATURE / SHOWCASE SECTION ===== */
+  section{padding:120px 0;}
+  .showcase-top{display:flex;justify-content:space-between;gap:60px;align-items:flex-start;flex-wrap:wrap;}
+  .showcase-heading{max-width:480px;}
+  .showcase-heading h2{font-size:clamp(28px,3.4vw,40px);margin-top:14px;}
+  .showcase-desc{max-width:340px;color:var(--gray);font-size:15px;padding-top:8px;}
+
+  .review-stack{display:flex;align-items:center;gap:14px;margin-top:56px;}
+  .stack-avatars{display:flex;}
+  .stack-avatars .av{width:38px;height:38px;border-radius:50%;overflow:hidden;border:2px solid var(--white);margin-left:-10px;box-shadow:0 0 0 1px var(--border);}
+  .stack-avatars .av:first-child{margin-left:0;}
+  .stack-avatars .av img{width:100%;height:100%;object-fit:cover;}
+  .review-count{font-family:'Fraunces',serif;font-size:22px;}
+  .review-count small{display:block;font-family:'Inter',sans-serif;font-size:12px;color:var(--gray);font-weight:400;}
+
+  .showcase-row{display:flex;gap:26px;align-items:flex-start;margin-top:56px;}
+  .showcase-note{max-width:230px;font-size:13.5px;color:var(--gray);padding-top:110px;}
+  .showcase-carousel{flex:1;display:flex;gap:20px;overflow:hidden;}
+  .showcase-nav{display:flex;flex-direction:column;gap:10px;padding-top:110px;}
+  .sc-arrow{
+    width:40px;height:40px;border-radius:50%;border:1px solid var(--border);
+    display:flex;align-items:center;justify-content:center;cursor:pointer;
+    transition:background .3s ease,border-color .3s ease;background:var(--white);
+  }
+  .sc-arrow:hover{background:var(--black);border-color:var(--black);color:var(--white);}
+  .sc-arrow.dark{background:var(--black);color:var(--white);border-color:var(--black);}
+  .sc-arrow.dark:hover{background:var(--brown);border-color:var(--brown);}
+
+  .sc-card{
+    position:relative;flex:0 0 auto;width:280px;aspect-ratio:4/5;border-radius:18px;overflow:hidden;
+    transition:transform .5s cubic-bezier(.2,.7,.3,1);
+  }
+  .sc-card img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease;}
+  .sc-card:hover img{transform:scale(1.06);}
+  .sc-card-label{
+    position:absolute;bottom:0;left:0;right:0;padding:20px;
+    background:linear-gradient(to top, rgba(22,19,15,0.75), transparent 65%);
+    color:var(--white);display:flex;justify-content:space-between;align-items:flex-end;
+  }
+  .sc-card-label span{font-family:'Fraunces',serif;font-size:18px;max-width:150px;line-height:1.2;}
+  .sc-card-label .mini-arrow{
+    width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,0.18);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+    backdrop-filter:blur(4px);transition:background .3s ease;
+  }
+  .sc-card:hover .mini-arrow{background:var(--white);color:var(--black);}
+
+  /* ===== ABOUT / STATS ===== */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;}
+  .about-media{border-radius:20px;overflow:hidden;aspect-ratio:4/3.1;}
+  .about-media img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--off);}
+  .about-media{background:var(--off);}
+  .stats-row{display:flex;gap:50px;margin-top:36px;}
+  .stat-num{font-family:'Fraunces',serif;font-size:38px;color:var(--black);}
+  .stat-label{font-size:12px;letter-spacing:0.03em;color:var(--gray);margin-top:4px;text-transform:uppercase;}
+
+  .about-copy h2{font-size:clamp(28px,3.6vw,42px);margin:14px 0 22px 0;}
+  .about-copy p.lead{color:var(--gray);font-size:15.5px;max-width:440px;}
+  .about-actions{display:flex;align-items:center;justify-content:space-between;margin-top:40px;flex-wrap:wrap;gap:26px;}
+  .cred-cards{display:flex;gap:14px;}
+  .cred-card{
+    width:150px;background:var(--off);border-radius:14px;padding:14px;
+    display:flex;flex-direction:column;gap:10px;
+  }
+  .cred-card .cc-img{width:36px;height:36px;border-radius:50%;overflow:hidden;}
+  .cred-card .cc-img img{width:100%;height:100%;object-fit:cover;}
+  .cred-card .cc-title{font-family:'Fraunces',serif;font-size:14px;}
+  .cred-card .cc-sub{font-size:11px;color:var(--gray);}
+
+  /* ===== DIFFERENTIALS ===== */
+  .diff-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border);}
+  .diff-item{padding:34px 30px 0 0;border-right:1px solid var(--border);}
+  .diff-item:last-child{border-right:none;}
+  .diff-num{font-family:'Fraunces',serif;font-style:italic;color:var(--brown);font-size:15px;}
+  .diff-item h3{font-size:19px;margin:16px 0 10px 0;font-weight:500;}
+  .diff-item p{font-size:14px;color:var(--gray);}
+
+  /* ===== PROCEDIMENTOS DETAIL LIST ===== */
+  .bg-off{background:var(--off);}
+  .proc-wrap{display:flex;gap:70px;align-items:flex-start;}
+  .proc-list{flex:1 1 56%;}
+  .proc-row{border-bottom:1px solid var(--border);padding:28px 0;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:20px;transition:padding-left .3s ease;}
+  .proc-row:first-child{border-top:1px solid var(--border);}
+  .proc-row:hover{padding-left:14px;}
+  .proc-row-left{flex:1;}
+  .proc-row h3{font-size:23px;font-weight:400;transition:color .3s ease;}
+  .proc-row:hover h3{color:var(--brown);}
+  .proc-row p{font-size:14px;color:var(--gray);margin-top:8px;max-width:420px;}
+  .proc-row .saiba{font-size:13px;color:var(--brown);display:flex;align-items:center;gap:6px;flex-shrink:0;}
+  .proc-media{flex:1 1 44%;position:sticky;top:120px;height:540px;background:var(--white);border-radius:18px;border:1px solid var(--border);overflow:hidden;}
+  .proc-media-item{position:absolute;inset:0;opacity:0;transition:opacity .5s ease;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:40px;}
+  .proc-media-item.active{opacity:1;}
+  .proc-media-item img{width:100%;height:100%;object-fit:cover;}
+  .proc-media-item .placeholder-label{font-family:'Fraunces',serif;font-style:italic;font-size:32px;color:var(--brown);max-width:280px;}
+  .proc-media-item .placeholder-sub{font-size:13px;color:var(--gray);margin-top:14px;}
+
+  /* ===== RESULTADOS ===== */
+  .results-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:40px;align-items:start;}
+  .result-card{border-radius:18px;overflow:hidden;border:1px solid var(--border);}
+  .result-card .ba-imgs{display:flex;}
+  .result-card .ba-imgs > div{flex:1;position:relative;overflow:hidden;aspect-ratio:3/4;}
+  .result-card .ba-imgs img{width:100%;height:100%;object-fit:cover;}
+  .result-card .ba-tag{position:absolute;top:14px;left:14px;background:rgba(255,255,255,0.92);border-radius:100px;padding:5px 14px;font-size:11px;color:var(--black);font-family:'Fraunces',serif;font-style:italic;}
+  .result-card-caption{padding:22px 26px;border-top:1px solid var(--border);}
+  .result-card-caption h3{font-size:19px;font-weight:500;}
+  .result-card-caption p{font-size:13.5px;color:var(--gray);margin-top:6px;}
+  .results-disclaimer{margin-top:40px;font-size:13px;font-style:italic;color:var(--gray);font-family:'Fraunces',serif;max-width:560px;}
+
+  /* ===== TESTIMONIALS ===== */
+  .bg-black{background:var(--black);color:var(--white);}
+  .bg-black h2,.bg-black h3,.bg-black .eyebrow{color:var(--white);}
+  .bg-black .eyebrow{color:var(--brown-light);}
+  .rating-banner{display:flex;align-items:baseline;gap:26px;flex-wrap:wrap;margin-bottom:64px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,0.15);}
+  .rating-banner .big{font-family:'Fraunces',serif;font-size:62px;}
+  .rating-banner .stars{color:var(--brown-light);font-size:18px;letter-spacing:3px;}
+  .rating-banner .rb-sub{color:rgba(255,255,255,0.65);font-size:14px;}
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,0.15);}
+  .testi-card{padding:34px 30px 0 0;border-right:1px solid rgba(255,255,255,0.15);}
+  .testi-card:last-child{border-right:none;padding-right:0;}
+  .testi-card:not(:first-child){padding-left:30px;}
+  .testi-stars{color:var(--brown-light);font-size:12px;letter-spacing:2px;margin-bottom:16px;}
+  .testi-card p.quote{font-family:'Fraunces',serif;font-style:italic;font-size:17.5px;line-height:1.5;color:var(--white);margin-bottom:20px;}
+  .testi-attrib{font-size:12px;color:rgba(255,255,255,0.55);}
+
+  /* ===== STEPS ===== */
+  .steps-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:46px;margin-top:56px;}
+  .step-item{padding-top:24px;border-top:1px solid var(--border);}
+  .step-num{font-family:'Fraunces',serif;font-style:italic;font-size:15px;color:var(--brown);}
+  .step-item h3{font-size:21px;margin:14px 0 10px 0;font-weight:500;}
+  .step-item p{font-size:14px;color:var(--gray);max-width:280px;}
+  .steps-cta{margin-top:54px;}
+
+  /* ===== GALLERY ===== */
+  .gallery-grid{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:22px;}
+  .gallery-grid .g-main{grid-row:1/3;}
+  .gallery-item{overflow:hidden;position:relative;border-radius:18px;}
+  .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+  .gallery-item:hover img{transform:scale(1.045);}
+  .gallery-item .g-cap{position:absolute;bottom:0;left:0;right:0;padding:20px 22px;background:linear-gradient(to top, rgba(22,19,15,0.65), transparent);color:var(--white);font-size:13px;}
+  .g-main{aspect-ratio:4/5.2;}
+  .g-side{aspect-ratio:16/10;}
+
+  /* ===== FAQ ===== */
+  .faq-wrap{max-width:820px;}
+  .faq-item{border-bottom:1px solid var(--border);}
+  .faq-item:first-child{border-top:1px solid var(--border);}
+  .faq-q{display:flex;justify-content:space-between;align-items:center;padding:24px 0;cursor:pointer;gap:20px;}
+  .faq-q h3{font-size:18px;font-weight:400;font-family:'Fraunces',serif;}
+  .faq-icon{width:20px;height:20px;position:relative;flex-shrink:0;}
+  .faq-icon::before,.faq-icon::after{content:'';position:absolute;background:var(--black);transition:transform .3s ease;}
+  .faq-icon::before{width:100%;height:1px;top:50%;left:0;transform:translateY(-50%);}
+  .faq-icon::after{width:1px;height:100%;left:50%;top:0;transform:translateX(-50%);}
+  .faq-item.open .faq-icon::after{transform:translateX(-50%) rotate(90deg);opacity:0;}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .4s ease;}
+  .faq-item.open .faq-a{max-height:200px;padding-bottom:24px;}
+  .faq-a p{font-size:14.5px;color:var(--gray);max-width:640px;}
+
+  /* ===== FINAL CTA ===== */
+  .final-cta{text-align:center;padding:140px 0;}
+  .final-cta .eyebrow{color:var(--brown-light);}
+  .final-cta h2{font-size:clamp(32px,5vw,54px);color:var(--white);margin:18px auto 22px auto;max-width:680px;}
+  .final-cta p{color:rgba(255,255,255,0.7);max-width:480px;margin:0 auto 42px auto;font-size:16px;}
+
+  /* ===== LOCATION ===== */
+  .location-wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  .loc-details h3{font-size:24px;margin-bottom:20px;font-weight:500;}
+  .loc-line{display:flex;gap:14px;padding:15px 0;border-top:1px solid var(--border);font-size:14.5px;}
+  .loc-line:last-of-type{border-bottom:1px solid var(--border);}
+  .loc-label{color:var(--brown);flex:0 0 100px;font-size:12.5px;font-family:'Fraunces',serif;font-style:italic;}
+  .loc-ctas{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap;}
+  .map-frame{border-radius:18px;border:1px solid var(--border);height:400px;overflow:hidden;background:var(--off);}
+  .map-frame iframe{width:100%;height:100%;border:0;filter:grayscale(0.2) contrast(1.02);}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--black);color:rgba(255,255,255,0.75);padding:64px 0 28px 0;}
+  .footer-top{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:46px;border-bottom:1px solid rgba(255,255,255,0.14);flex-wrap:wrap;gap:36px;}
+  .footer-logo{font-family:'Fraunces',serif;font-style:italic;font-size:23px;color:var(--white);}
+  .footer-logo small{display:block;font-family:'Inter',sans-serif;font-style:normal;font-size:12px;color:rgba(255,255,255,0.55);margin-top:8px;}
+  .footer-links{display:flex;gap:56px;flex-wrap:wrap;}
+  .footer-col h4{font-size:12px;color:var(--brown-light);letter-spacing:0.04em;margin-bottom:14px;font-weight:500;}
+  .footer-col a{display:block;font-size:14px;color:rgba(255,255,255,0.7);margin-bottom:9px;}
+  .footer-col a:hover{color:var(--white);}
+  .footer-bottom{padding-top:24px;display:flex;justify-content:space-between;font-size:12px;color:rgba(255,255,255,0.4);flex-wrap:wrap;gap:10px;}
+
+  /* ===== FLOATING WHATSAPP ===== */
+  .float-wa{position:fixed;bottom:28px;right:28px;width:56px;height:56px;border-radius:50%;background:var(--black);display:flex;align-items:center;justify-content:center;z-index:900;box-shadow:0 6px 22px rgba(0,0,0,0.25);transition:background .3s ease,transform .3s ease;}
+  .float-wa:hover{background:var(--brown);transform:translateY(-2px) scale(1.05);}
+  .float-wa svg{width:26px;height:26px;}
+
+  :focus-visible{outline:2px solid var(--brown);outline-offset:3px;}
+
+  @media (max-width:1080px){
+    .diff-grid{grid-template-columns:repeat(2,1fr);row-gap:36px;}
+    .diff-item:nth-child(2n){border-right:none;}
+    .proc-media{display:none;}
+    .about-grid{grid-template-columns:1fr;gap:40px;}
+    .results-grid{grid-template-columns:1fr;}
+    .testi-grid{grid-template-columns:1fr;}
+    .testi-card{border-right:none !important;padding:30px 0 !important;border-bottom:1px solid rgba(255,255,255,0.15);}
+    .steps-wrap{grid-template-columns:1fr;gap:34px;}
+    .gallery-grid{grid-template-columns:1fr;}
+    .g-main{aspect-ratio:16/10;}
+    .location-wrap{grid-template-columns:1fr;}
+    .showcase-note{display:none;}
+    .hero-headline{max-width:100%;}
+  }
+  @media (max-width:860px){
+    .container{padding:0 22px;}
+    nav.main-nav,.header-actions .btn-outline{display:none;}
+    .burger{display:flex;}
+    .hero-top{flex-direction:column;gap:20px;}
+    .hero-sub{max-width:100%;}
+    .hero-bottom{flex-direction:column;align-items:flex-start;gap:24px;}
+    .hero-card{width:100%;}
+    section{padding:76px 0;}
+    .showcase-top{flex-direction:column;gap:20px;}
+    .about-actions{flex-direction:column;align-items:flex-start;}
+    .cred-cards{width:100%;}
+    .cred-card{flex:1;width:auto;}
+  }
+</style>
+</head>
+<body>
+
+<header id="siteHeader" class="on-image">
+  <div class="container">
+    <a href="#" class="logo">Dra. Loriane <span>Fagundes</span></a>
+    <nav class="main-nav">
+      <a href="#inicio">Início</a>
+      <a href="#procedimentos">Procedimentos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#localizacao">Localização</a>
+    </nav>
+    <div class="header-actions">
+      <div class="cta-group">
+        <a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank" class="btn btn-white">Agendar avaliação</a>
+        <a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank" class="btn-arrow" aria-label="Agendar pelo WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <a href="#" class="logo">Dra. Loriane <span>Fagundes</span></a>
+    <button class="mobile-close" id="mobileCloseBtn" aria-label="Fechar menu">&times;</button>
+  </div>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#procedimentos">Procedimentos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#localizacao">Localização</a>
+  </nav>
+  <a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank" class="btn btn-primary" style="justify-content:center;">Agendar avaliação</a>
+</div>
+
+<!-- ================= HERO CAROUSEL ================= -->
+<section class="hero" id="inicio" style="padding:0;">
+  <div class="hero-slide active" data-caption="Dra. Loriane Fagundes" data-role="Biomedicina Estética">
+    
+  </div>
+  <div class="hero-slide" data-caption="Nosso espaço" data-role="Clínica em Belo Horizonte">
+  </div>
+  <div class="hero-slide" data-caption="Preenchimento Labial" data-role="Realce natural">
+  </div>
+  <div class="hero-slide" data-caption="Rinomodelação" data-role="Harmonização sem cirurgia">
+    
+  </div>
+  <div class="hero-slide" data-caption="Resultado real" data-role="Paciente da clínica">
+  </div>
+
+  <div class="hero-nav">
+    <button class="hero-nav-arrow" id="heroPrev" aria-label="Slide anterior">
+      <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <span id="heroIndexCur">01</span>
+    <div class="hero-progress"><div class="hero-progress-bar" id="heroProgressBar"></div></div>
+    <span id="heroIndexMax">05</span>
+    <button class="hero-nav-arrow" id="heroNext" aria-label="Próximo slide">
+      <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <div class="hero-content">
+    <div class="container hero-top">
+      <h1 class="hero-headline">Realce sua beleza.<br>Preserve sua essência.</h1>
+      <p class="hero-sub">Procedimentos estéticos personalizados para valorizar sua beleza natural, com segurança, cuidado e naturalidade.</p>
+    </div>
+    <div class="container hero-bottom">
+      <div class="service-pills">
+        <span class="service-pill is-active">Harmonização Facial</span>
+        <span class="service-pill">Preenchimento Labial</span>
+        <span class="service-pill">Botox</span>
+        <span class="service-pill">Rinomodelação</span>
+        <span class="service-pill">Perfiloplastia</span>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-avatar"></div>
+        <div class="hero-card-text">
+          <div class="name" id="heroCardName">Dra. Loriane Fagundes</div>
+          <div class="role" id="heroCardRole">Biomedicina Estética</div>
+          <div class="hero-card-rating">5.0 ★ · +100 avaliações</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIGNATURE PROCEDURES SHOWCASE ================= -->
+<section>
+  <div class="container">
+    <div class="showcase-top reveal">
+      <div class="showcase-heading">
+        <span class="eyebrow">Nossos diferenciais</span>
+        <h2>Conheça nossos procedimentos em destaque</h2>
+      </div>
+      <p class="showcase-desc">Cuidado estético moderno, entregue com conforto, precisão e atenção aos detalhes — em um ambiente pensado para acolher cada paciente.</p>
+    </div>
+
+    <div class="review-stack reveal">
+      <div class="stack-avatars">
+        <div class="av"></div>
+        <div class="av"></div>
+      </div>
+      <div class="review-count">+100<small>Avaliações no Google</small></div>
+    </div>
+
+    <div class="showcase-row">
+      <p class="showcase-note reveal">Conheça as possibilidades de tratamento e agende sua avaliação personalizada com a Dra. Loriane.</p>
+      <div class="showcase-carousel reveal-stagger" id="scCarousel">
+        <div class="sc-card">
+          <div class="sc-card-label">
+            <span>Preenchimento Labial</span>
+            <div class="mini-arrow"><svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+        </div>
+        <div class="sc-card">
+          
+          <div class="sc-card-label">
+            <span>Rinomodelação</span>
+            <div class="mini-arrow"><svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+        </div>
+        <div class="sc-card">
+          <div class="sc-card-label">
+            <span>Nosso espaço</span>
+            <div class="mini-arrow"><svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          </div>
+        </div>
+      </div>
+      <div class="showcase-nav">
+        <div class="sc-arrow dark" id="scPrev">
+          <svg viewBox="0 0 24 24" fill="none" width="15" height="15"><path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="sc-arrow" id="scNext">
+          <svg viewBox="0 0 24 24" fill="none" width="15" height="15"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT / STATS ================= -->
+<section class="bg-off" id="sobre">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="about-media">
+        </div>
+        <div class="stats-row">
+          <div>
+            <div class="stat-num">5.0</div>
+            <div class="stat-label">Avaliação Google</div>
+          </div>
+          <div>
+            <div class="stat-num">+100</div>
+            <div class="stat-label">Avaliações</div>
+          </div>
+          <div>
+            <div class="stat-num">11,7K</div>
+            <div class="stat-label">Seguidores</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-copy reveal">
+        <span class="eyebrow">Sobre a Dra. Loriane</span>
+        <h2>Excelência em estética com cuidado personalizado.</h2>
+        <p class="lead">Na Dra. Loriane Fagundes, cada atendimento começa com uma avaliação individual. O objetivo não é transformar quem você é, mas entender suas características e encontrar possibilidades para realçar sua beleza de forma equilibrada.</p>
+        <div class="about-actions">
+          <a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank" class="btn btn-primary">Quero conhecer meu tratamento</a>
+          <div class="cred-cards">
+            <div class="cred-card">
+              <div class="cc-img"></div>
+              <div class="cc-title">11,7K</div>
+              <div class="cc-sub">Seguidores no Instagram</div>
+            </div>
+            <div class="cred-card">
+              <div class="cc-img" style="display:flex;align-items:center;justify-content:center;background:var(--white);color:var(--brown);font-family:'Fraunces',serif;font-style:italic;">★</div>
+              <div class="cc-title">5.0</div>
+              <div class="cc-sub">Avaliação no Google</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIFERENCIAIS ================= -->
+<section>
+  <div class="container">
+    <div class="showcase-heading reveal" style="margin-bottom:20px;">
+      <span class="eyebrow">Nossa abordagem</span>
+      <h2>Cuidar da sua beleza começa com entender você.</h2>
+    </div>
+    <div class="diff-grid reveal-stagger">
+      <div class="diff-item">
+        <span class="diff-num">01</span>
+        <h3>Avaliação personalizada</h3>
+        <p>Cada procedimento é pensado de acordo com as necessidades e objetivos individuais.</p>
+      </div>
+      <div class="diff-item">
+        <span class="diff-num">02</span>
+        <h3>Naturalidade</h3>
+        <p>Valorizar os traços e características de cada paciente, evitando resultados artificiais.</p>
+      </div>
+      <div class="diff-item">
+        <span class="diff-num">03</span>
+        <h3>Cuidado em cada etapa</h3>
+        <p>Atendimento próximo e orientação durante todo o processo.</p>
+      </div>
+      <div class="diff-item">
+        <span class="diff-num">04</span>
+        <h3>Experiência</h3>
+        <p>Uma profissional com presença digital consolidada e uma comunidade de pacientes que confiam em seu trabalho.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCEDIMENTOS DETALHADO ================= -->
+<section class="bg-off" id="procedimentos">
+  <div class="container">
+    <div class="showcase-heading reveal" style="margin-bottom:56px;">
+      <span class="eyebrow">O que tratamos</span>
+      <h2>Procedimentos para valorizar o que você já tem de melhor</h2>
+    </div>
+    <div class="proc-wrap">
+      <div class="proc-list" id="procList">
+        <div class="proc-row" data-target="proc-harm">
+          <div class="proc-row-left"><h3>Harmonização Facial</h3><p>Procedimentos personalizados para equilíbrio e harmonia facial.</p></div>
+          <span class="saiba">Saiba mais →</span>
+        </div>
+        <div class="proc-row" data-target="proc-labial">
+          <div class="proc-row-left"><h3>Preenchimento Labial</h3><p>Realce e definição dos lábios respeitando a proporção facial.</p></div>
+          <span class="saiba">Saiba mais →</span>
+        </div>
+        <div class="proc-row" data-target="proc-botox">
+          <div class="proc-row-left"><h3>Botox</h3><p>Procedimento voltado à suavização de linhas e prevenção de marcas de expressão.</p></div>
+          <span class="saiba">Saiba mais →</span>
+        </div>
+        <div class="proc-row" data-target="proc-rino">
+          <div class="proc-row-left"><h3>Rinomodelação</h3><p>Técnica estética voltada à harmonização visual do nariz sem cirurgia.</p></div>
+          <span class="saiba">Saiba mais →</span>
+        </div>
+        <div class="proc-row" data-target="proc-perfil">
+          <div class="proc-row-left"><h3>Perfiloplastia</h3><p>Tratamentos voltados à harmonia e equilíbrio do perfil facial.</p></div>
+          <span class="saiba">Saiba mais →</span>
+        </div>
+        <div class="proc-row" data-target="proc-melasma">
+          <div class="proc-row-left"><h3>Tratamento para Melasma</h3><p>Cuidados personalizados para melhorar a aparência da pele com acompanhamento profissional.</p></div>
+          <span class="saiba">Saiba mais →</span>
+        </div>
+        <div class="proc-row" data-target="proc-varizes">
+          <div class="proc-row-left"><h3>Tratamento de Varizes</h3><p>Procedimentos direcionados ao cuidado estético das pernas.</p></div>
+          <span class="saiba">Saiba mais →</span>
+        </div>
+      </div>
+
+      <div class="proc-media" id="procMedia">
+        <div class="proc-media-item" id="proc-harm">
+          <div class="placeholder-label">Harmonização Facial</div>
+          <div class="placeholder-sub">Equilíbrio e simetria, respeitando sua estrutura natural</div>
+        </div>
+        <div class="proc-media-item" id="proc-labial"></div>
+        <div class="proc-media-item" id="proc-botox">
+          <div class="placeholder-label">Botox</div>
+          <div class="placeholder-sub">Suavidade na expressão, sem perder a naturalidade</div>
+        </div>
+        <div class="proc-media-item" id="proc-rino"></div>
+        <div class="proc-media-item" id="proc-perfil">
+          <div class="placeholder-label">Perfiloplastia</div>
+          <div class="placeholder-sub">Harmonia de perfil pensada em conjunto com você</div>
+        </div>
+        <div class="proc-media-item" id="proc-melasma">
+          <div class="placeholder-label">Melasma</div>
+          <div class="placeholder-sub">Cuidado contínuo e acompanhamento profissional</div>
+        </div>
+        <div class="proc-media-item" id="proc-varizes">
+          <div class="placeholder-label">Varizes</div>
+          <div class="placeholder-sub">Procedimentos estéticos dedicados ao cuidado das pernas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESULTADOS ================= -->
+<section id="resultados">
+  <div class="container">
+    <div class="showcase-heading reveal" style="margin-bottom:56px;">
+      <span class="eyebrow">Resultados reais</span>
+      <h2>Resultados que valorizam a sua individualidade</h2>
+    </div>
+    <div class="results-grid reveal-stagger">
+      <div class="result-card">
+        <div class="ba-imgs" style="display:block;background:var(--off);">
+          <div style="width:100%;aspect-ratio:auto;">
+            <span class="ba-tag">Antes / Depois</span>
+          </div>
+        </div>
+        <div class="result-card-caption">
+          <h3>Rinomodelação</h3>
+          <p>Harmonização visual do perfil nasal, mantendo a naturalidade dos traços.</p>
+        </div>
+      </div>
+      <div class="result-card">
+        <div class="ba-imgs">
+          <div style="flex:1;"><span class="ba-tag">Antes / Depois</span></div>
+        </div>
+        <div class="result-card-caption">
+          <h3>Preenchimento Labial</h3>
+          <p>Realce sutil do contorno labial, respeitando a proporção do rosto.</p>
+        </div>
+      </div>
+    </div>
+    <p class="results-disclaimer">Os resultados podem variar de acordo com as características e necessidades de cada paciente.</p>
+  </div>
+</section>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section class="bg-black" id="depoimentos">
+  <div class="container">
+    <div class="rating-banner reveal">
+      <span class="big">5.0</span>
+      <div>
+        <div class="stars">★★★★★</div>
+        <div class="rb-sub">+100 avaliações no Google</div>
+      </div>
+    </div>
+    <span class="eyebrow">Quem passa pela clínica, recomenda</span>
+    <div class="testi-grid reveal-stagger" style="margin-top:24px;">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"Excelente profissional, paciente, tranquila e eficiente. Estou amando fazer as aplicações de varizes com a Dra. Loriane, mão super leve e não sinto nenhuma dor. Eu indico, com certeza!"</p>
+        <div class="testi-attrib">Avaliação verificada — Google</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"Melhor profissional que tive a oportunidade de conhecer, super competente, atenciosa, além de ser um ser humano incrível!"</p>
+        <div class="testi-attrib">Avaliação verificada — Google</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"Excelente profissional, super atenciosa e cuidadosa. Explica cada processo de forma clara, sempre respeitando as necessidades e individualidade de cada pessoa."</p>
+        <div class="testi-attrib">Avaliação verificada — Google</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMO FUNCIONA ================= -->
+<section class="bg-off">
+  <div class="container">
+    <div class="showcase-heading reveal" style="margin-bottom:20px;">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Seu cuidado começa com uma conversa.</h2>
+    </div>
+    <div class="steps-wrap reveal-stagger">
+      <div class="step-item">
+        <span class="step-num">01</span>
+        <h3>Agende sua avaliação</h3>
+        <p>Entre em contato pelo WhatsApp e escolha o melhor horário.</p>
+      </div>
+      <div class="step-item">
+        <span class="step-num">02</span>
+        <h3>Avaliação personalizada</h3>
+        <p>Converse sobre seus objetivos, necessidades e possibilidades de tratamento.</p>
+      </div>
+      <div class="step-item">
+        <span class="step-num">03</span>
+        <h3>Plano personalizado</h3>
+        <p>Receba uma recomendação pensada de acordo com suas características e objetivos.</p>
+      </div>
+    </div>
+    <div class="steps-cta reveal">
+      <a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank" class="btn btn-primary">Agendar avaliação pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERIA ================= -->
+<section>
+  <div class="container">
+    <div class="showcase-heading reveal" style="margin-bottom:56px;">
+      <span class="eyebrow">O espaço</span>
+      <h2>Um espaço pensado para cuidar de você</h2>
+    </div>
+    <div class="gallery-grid reveal-stagger">
+      <div class="gallery-item g-main">
+        
+        <div class="g-cap">Dra. Loriane Fagundes</div>
+      </div>
+      <div class="gallery-item g-side">
+        <div class="g-cap">Recepção da clínica</div>
+      </div>
+      <div class="gallery-item g-side">
+        <div class="g-cap">Detalhe de tratamento</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="bg-off">
+  <div class="container">
+    <div class="showcase-heading reveal" style="margin-bottom:20px;">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Dúvidas frequentes</h2>
+    </div>
+    <div class="faq-wrap reveal" id="faqWrap">
+      <div class="faq-item">
+        <div class="faq-q"><h3>Como funciona a avaliação?</h3><span class="faq-icon"></span></div>
+        <div class="faq-a"><p>Durante a avaliação, suas necessidades e objetivos são analisados individualmente para entender quais possibilidades de tratamento fazem sentido para você.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><h3>Quais procedimentos são realizados?</h3><span class="faq-icon"></span></div>
+        <div class="faq-a"><p>A clínica trabalha com diferentes procedimentos e tratamentos estéticos, incluindo harmonização facial, preenchimentos, botox, rinomodelação, perfiloplastia, tratamentos para melasma e outros.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><h3>Como faço para agendar?</h3><span class="faq-icon"></span></div>
+        <div class="faq-a"><p>Entre em contato pelo WhatsApp através do botão de agendamento.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><h3>Onde fica a clínica?</h3><span class="faq-icon"></span></div>
+        <div class="faq-a"><p>Av. dos Engenheiros, 363, sala 08 - 2º andar - Castelo, Belo Horizonte - MG.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><h3>Preciso saber qual procedimento quero antes da avaliação?</h3><span class="faq-icon"></span></div>
+        <div class="faq-a"><p>Não. Durante a avaliação, você poderá conversar sobre seus objetivos e conhecer as possibilidades indicadas para o seu caso.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="bg-black final-cta">
+  <div class="container reveal">
+    <span class="eyebrow">Sua beleza, do seu jeito</span>
+    <h2>Pronta para cuidar de você?</h2>
+    <p>Agende sua avaliação e descubra quais possibilidades fazem sentido para os seus objetivos.</p>
+    <a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank" class="btn btn-cream">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+
+<!-- ================= LOCALIZAÇÃO ================= -->
+<section id="localizacao">
+  <div class="container">
+    <div class="showcase-heading reveal" style="margin-bottom:56px;">
+      <span class="eyebrow">Onde estamos</span>
+      <h2>Estamos em Belo Horizonte</h2>
+    </div>
+    <div class="location-wrap reveal">
+      <div class="loc-details">
+        <h3>Clínica de Estética Dra. Loriane Fagundes</h3>
+        <div class="loc-line"><span class="loc-label">Endereço</span><span>Av. dos Engenheiros, 363, sala 08 - 2º andar<br>Castelo - Belo Horizonte, MG<br>CEP 30840-300</span></div>
+        <div class="loc-line"><span class="loc-label">Telefone</span><span>(31) 99201-3326</span></div>
+        <div class="loc-ctas">
+          <a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank" class="btn btn-primary">WhatsApp</a>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Av.+dos+Engenheiros,+363,+Castelo,+Belo+Horizonte+-+MG,+30840-300" target="_blank" class="btn btn-outline">Como chegar</a>
+        </div>
+      </div>
+      <div class="map-frame">
+        <iframe src="https://www.google.com/maps?q=Av.+dos+Engenheiros,+363,+Castelo,+Belo+Horizonte+-+MG,+30840-300&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa da clínica"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">Dra. Loriane Fagundes<small>Estética Avançada</small></div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="#procedimentos">Procedimentos</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#depoimentos">Depoimentos</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <a href="https://www.instagram.com/dralorianefagundes/" target="_blank">Instagram</a>
+          <a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank">WhatsApp</a>
+          <a href="#localizacao">Localização</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dra. Loriane Fagundes — Estética Avançada</span>
+      <span>Av. dos Engenheiros, 363 · Castelo · Belo Horizonte, MG</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://api.whatsapp.com/send?phone=5531992013326&text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20seus%20procedimentos%2C%20gostaria%20de%20marcar%20meu%20agendamento!" target="_blank" class="float-wa" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.02 3C9.4 3 4 8.37 4 15c0 2.34.68 4.52 1.86 6.36L4 29l7.86-1.8A11.9 11.9 0 0 0 16.02 27C22.63 27 28 21.63 28 15S22.63 3 16.02 3Z" fill="#FFFFFF"/>
+    <path d="M22.1 18.1c-.33-.17-1.95-.96-2.25-1.07-.3-.11-.52-.17-.74.17-.22.33-.85 1.07-1.04 1.29-.19.22-.38.25-.71.08-.33-.17-1.4-.51-2.66-1.63-.98-.87-1.65-1.95-1.84-2.28-.19-.33-.02-.5.15-.67.15-.15.33-.38.5-.58.17-.19.22-.33.33-.55.11-.22.06-.42-.03-.58-.08-.17-.74-1.77-1.01-2.43-.27-.64-.54-.55-.74-.56-.19-.01-.42-.01-.64-.01-.22 0-.58.08-.89.42-.3.33-1.16 1.13-1.16 2.76 0 1.63 1.19 3.2 1.36 3.42.17.22 2.34 3.57 5.67 5 3.34 1.43 3.34.95 3.94.89.6-.06 1.95-.79 2.22-1.56.28-.77.28-1.43.19-1.56-.08-.14-.3-.22-.63-.39Z" fill="var(--black)"/>
+  </svg>
+</a>
+
+<script>
+  // Header scroll state
+  const header = document.getElementById('siteHeader');
+  function updateHeader(){
+    const scrolled = window.scrollY > 30;
+    header.classList.toggle('scrolled', scrolled);
+  }
+  window.addEventListener('scroll', updateHeader);
+  updateHeader();
+
+  // Mobile menu
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+  burgerBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+  mobileCloseBtn.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  // ---- AI image replacement ----
+  // Replaces every website image with a fresh AI-generated image while preserving
+  // the existing layout, sizing, classes, captions and all other functionality.
+  function replaceAllImagesWithAI(){
+    const images = document.querySelectorAll('img');
+
+    images.forEach((img, index) => {
+      const alt = (img.getAttribute('alt') || '').trim();
+      const section = img.closest('section, article, div')?.querySelector('h1, h2, h3')?.textContent?.trim() || '';
+
+      let subject = alt || section || 'professional aesthetic clinic photography';
+      if(/antes|depois|resultado|rinomodel|nariz/i.test(subject)){
+        subject = 'subtle aesthetic facial treatment before and after result, side profile, realistic clinical photography, natural skin, professional lighting';
+      } else if(/loriane|doutora|dra\.?/i.test(subject)){
+        subject = 'elegant female aesthetic doctor portrait, sophisticated white outfit, premium aesthetic clinic, natural realistic photography';
+      } else if(/tratamento|procedimento|pele|facial|botox|preench|harmon/i.test(subject)){
+        subject = 'premium aesthetic clinic treatment, realistic professional medical photography, elegant clean environment, natural skin tones';
+      } else {
+        subject = 'premium aesthetic medicine clinic photography, ' + subject + ', realistic, elegant, natural, professional editorial photography';
+      }
+
+      const prompt = encodeURIComponent(subject + ', no text, no logos, no watermark');
+      img.src = 'https://image.pollinations.ai/prompt/' + prompt + '?width=1200&height=1500&nologo=true&seed=' + (index + 173);
+    });
+  }
+
+  replaceAllImagesWithAI();
+
+  // ---- Hero carousel ----
+  const slides = document.querySelectorAll('.hero-slide');
+  const pills = document.querySelectorAll('.service-pill');
+  const heroIndexCur = document.getElementById('heroIndexCur');
+  const heroProgressBar = document.getElementById('heroProgressBar');
+  const heroCardName = document.getElementById('heroCardName');
+  const heroCardRole = document.getElementById('heroCardRole');
+  let heroIdx = 0;
+  let heroTimer;
+
+  function pad(n){ return n < 10 ? '0'+n : ''+n; }
+
+  function showHeroSlide(i){
+    heroIdx = (i + slides.length) % slides.length;
+    slides.forEach((s, idx) => s.classList.toggle('active', idx === heroIdx));
+    pills.forEach((p, idx) => p.classList.toggle('is-active', idx === heroIdx % pills.length));
+    heroIndexCur.textContent = pad(heroIdx + 1);
+    heroProgressBar.style.width = (((heroIdx + 1) / slides.length) * 100) + '%';
+    const active = slides[heroIdx];
+    heroCardName.textContent = active.dataset.caption;
+    heroCardRole.textContent = active.dataset.role;
+  }
+
+  function nextHero(){ showHeroSlide(heroIdx + 1); }
+  function prevHero(){ showHeroSlide(heroIdx - 1); }
+
+  function restartHeroTimer(){
+    clearInterval(heroTimer);
+    heroTimer = setInterval(nextHero, 5500);
+  }
+
+  document.getElementById('heroNext').addEventListener('click', () => { nextHero(); restartHeroTimer(); });
+  document.getElementById('heroPrev').addEventListener('click', () => { prevHero(); restartHeroTimer(); });
+
+  showHeroSlide(0);
+  restartHeroTimer();
+
+  // ---- Signature showcase carousel ----
+  const scCarousel = document.getElementById('scCarousel');
+  const scPrev = document.getElementById('scPrev');
+  const scNext = document.getElementById('scNext');
+  scNext.addEventListener('click', () => scCarousel.scrollBy({left: 300, behavior:'smooth'}));
+  scPrev.addEventListener('click', () => scCarousel.scrollBy({left: -300, behavior:'smooth'}));
+
+  // Procedures hover sync
+  const procRows = document.querySelectorAll('.proc-row');
+  const procItems = document.querySelectorAll('.proc-media-item');
+  function activateProc(id){
+    procItems.forEach(item => item.classList.toggle('active', item.id === id));
+  }
+  procRows.forEach((row, i) => {
+    row.addEventListener('mouseenter', () => activateProc(row.dataset.target));
+    row.addEventListener('click', () => activateProc(row.dataset.target));
+    if(i === 0) activateProc(row.dataset.target);
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  // ---- Scroll reveal ----
+  const revealEls = document.querySelectorAll('.reveal, .reveal-stagger');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
